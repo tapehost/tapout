@@ -1,0 +1,8 @@
+{
+  "projectName": "Tapout",
+  "projectType": "Static website",
+  "framework": "Vite + React",
+  "compatibilityPurpose": "DeWEB hosting test",
+  "buildOutput": "dist",
+  "runtime": "none"
+}

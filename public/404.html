@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>404 — Tapout</title>
+    <style>
+      * { box-sizing: border-box; margin: 0; }
+      body {
+        min-height: 100dvh;
+        display: grid;
+        place-items: center;
+        padding: 2rem;
+        font-family: system-ui, sans-serif;
+        background: #0c0e10;
+        color: #e8e6e3;
+      }
+      h1 { font-size: clamp(3rem, 12vw, 6rem); letter-spacing: -0.04em; }
+      p { color: #8a9299; margin: 1rem 0 2rem; max-width: 28ch; line-height: 1.5; }
+      a {
+        color: #0c0e10;
+        background: #e85d3a;
+        padding: 0.75rem 1.5rem;
+        text-decoration: none;
+        font-weight: 600;
+        border-radius: 4px;
+      }
+      a:focus-visible { outline: 2px solid #e8e6e3; outline-offset: 3px; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>404</h1>
+      <p>This page isn’t part of the release. Head back to the main experience.</p>
+      <a href="./index.html">Return home</a>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#0c0e10"/>
+  <rect x="80" y="80" width="1040" height="470" rx="4" stroke="#2a3138" stroke-width="2"/>
+  <text x="120" y="280" fill="#e8e6e3" font-family="system-ui, sans-serif" font-size="88" font-weight="700" letter-spacing="-2">Tapout</text>
+  <text x="120" y="360" fill="#8a9299" font-family="system-ui, sans-serif" font-size="36">Ship the final cut</text>
+  <rect x="120" y="400" width="120" height="6" fill="#e85d3a"/>
+</svg>
