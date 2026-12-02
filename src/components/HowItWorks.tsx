@@ -5,7 +5,7 @@ export function HowItWorks() {
     <section id="how-it-works" className="steps section" aria-labelledby="steps-heading">
       <div className="section-header reveal">
         <p className="eyebrow">How it works</p>
-        <h2 id="steps-heading">Four gates to go-live</h2>
+        <h2 id="steps-heading">A few gates to go-live</h2>
       </div>
       <ol className="steps__list">
         {steps.map((item, index) => (
