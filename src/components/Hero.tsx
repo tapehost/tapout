@@ -12,7 +12,7 @@ export function Hero() {
           Ship the <span className="accent-word">final cut</span>
         </h1>
         <p className="lead">
-          Tapout is a mindset and a method: shape every surface with intention, run tight
+          Tapout is a mindset... a method: shape every surface with intention, run tight
           checkpoints, and deliver experiences that feel finished—not rushed.
         </p>
         <div className="hero__actions">
