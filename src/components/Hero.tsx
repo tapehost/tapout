@@ -9,7 +9,7 @@ export function Hero() {
       <div className="hero__content reveal">
         <p className="eyebrow">Digital release craft</p>
         <h1 id="hero-heading">
-          Ship the <span className="accent-word">final cut</span>
+          Ship the <span className="accent-word">update</span>
         </h1>
         <p className="lead">
           Tapout is a mindset... a method: shape every surface with intention, run tight
